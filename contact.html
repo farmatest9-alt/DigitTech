@@ -3,787 +3,472 @@
 <html lang="fr">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102F68">
+    <meta name="description" content="Contactez DigitTech pour obtenir des informations sur nos formations digitales, les inscriptions et l'accompagnement.">
 
-  <meta name="theme-color" content="#102F68">
-  <meta name="description" content="Contactez DigitTech pour obtenir des informations sur nos formations digitales, les inscriptions et l'accompagnement.">
+    <title>Contact | DigitTech</title>
 
-  <title>Contact | DigitTech</title>
+    <!-- Feuille de style commune -->
+    <link rel="stylesheet" href="style.css">
 
-  <link rel="stylesheet" href="style.css">
+    <!-- Polices -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-  <style>
-
-    /* ================= CONTACT ================= */
-
-    .contact-section {
-      padding: 75px 7%;
-      background: var(--background);
-    }
-
-    .contact-heading {
-      max-width: 720px;
-      margin: 0 auto 45px;
-      text-align: center;
-    }
-
-    .contact-label {
-      display: inline-block;
-      padding: 8px 17px;
-      border-radius: 30px;
-      background: #eaf1ff;
-      color: var(--primary);
-      font-size: 13px;
-      font-weight: 600;
-      margin-bottom: 15px;
-    }
-
-    .contact-heading h2 {
-      color: var(--text);
-      font-size: clamp(25px, 4vw, 36px);
-      font-weight: 800;
-      margin-bottom: 12px;
-    }
-
-    .contact-heading p {
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-      max-width: 1150px;
-      margin: auto;
-    }
-
-    .contact-card {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 28px 24px;
-      box-shadow: 0 8px 25px rgba(20, 50, 90, 0.04);
-      transition: 0.3s ease;
-    }
-
-    .contact-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 14px 30px rgba(20, 50, 90, 0.09);
-      border-color: #cbdaf4;
-    }
-
-    .contact-icon {
-      width: 58px;
-      height: 58px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #eaf1ff;
-      color: var(--primary);
-      border-radius: 16px;
-      font-size: 24px;
-      margin-bottom: 20px;
-    }
-
-    .contact-card h3 {
-      color: var(--text);
-      font-size: 17px;
-      font-weight: 700;
-      margin-bottom: 12px;
-    }
-
-    .contact-card p {
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 1.9;
-      margin: 0 0 22px;
-      flex-grow: 1;
-    }
-
-    .contact-card .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 12px 17px;
-      border-radius: 8px;
-      background: var(--primary);
-      color: white;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-      transition: 0.3s;
-    }
-
-    .contact-card .btn:hover {
-      background: var(--primary-dark);
-      transform: translateY(-2px);
-    }
-
-    .contact-status {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 8px 12px;
-      border-radius: 30px;
-      background: #eaf1ff;
-      color: var(--primary);
-      font-size: 12px;
-      font-weight: 600;
-    }
-
-    .contact-status i {
-      font-size: 9px;
-    }
-
-    /* ================= POURQUOI CONTACTER ================= */
-
-    .why-contact-section {
-      padding: 75px 7%;
-      background: var(--surface);
-    }
-
-    .why-contact-heading {
-      text-align: center;
-      max-width: 700px;
-      margin: 0 auto 40px;
-    }
-
-    .why-contact-heading h2 {
-      color: var(--text);
-      font-size: clamp(25px, 4vw, 34px);
-      font-weight: 800;
-      margin-bottom: 10px;
-    }
-
-    .why-contact-heading p {
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    .why-contact-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-      max-width: 1150px;
-      margin: auto;
-    }
-
-    .why-contact-card {
-      padding: 27px 23px;
-      background: var(--background);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      transition: 0.3s;
-    }
-
-    .why-contact-card:hover {
-      transform: translateY(-4px);
-      border-color: #cbdaf4;
-    }
-
-    .why-contact-card .why-icon {
-      width: 48px;
-      height: 48px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 14px;
-      background: #eaf1ff;
-      color: var(--primary);
-      font-size: 20px;
-      margin-bottom: 17px;
-    }
-
-    .why-contact-card h3 {
-      color: var(--text);
-      font-size: 16px;
-      margin-bottom: 10px;
-    }
-
-    .why-contact-card p {
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 1.8;
-      margin: 0;
-    }
-
-    /* ================= STATISTIQUES ================= */
-
-    .contact-stats-section {
-      padding: 65px 7%;
-      background: var(--background);
-    }
-
-    .contact-stats-heading {
-      text-align: center;
-      margin-bottom: 35px;
-    }
-
-    .contact-stats-heading h2 {
-      color: var(--text);
-      font-size: clamp(24px, 4vw, 32px);
-      font-weight: 800;
-    }
-
-    .contact-stats {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-      max-width: 1100px;
-      margin: auto;
-    }
-
-    .contact-stat {
-      text-align: center;
-      padding: 25px 15px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-    }
-
-    .contact-stat h3 {
-      color: var(--primary);
-      font-size: 30px;
-      font-weight: 800;
-      margin-bottom: 5px;
-    }
-
-    .contact-stat p {
-      color: var(--muted);
-      font-size: 13px;
-      margin: 0;
-    }
-
-    /* ================= APPEL FINAL ================= */
-
-    .contact-cta {
-      padding: 70px 7%;
-      background: var(--surface);
-      text-align: center;
-    }
-
-    .contact-cta-content {
-      max-width: 780px;
-      margin: auto;
-      padding: 45px 25px;
-      border-radius: 22px;
-      background: linear-gradient(135deg, #174EA6, #102F68);
-      color: white;
-    }
-
-    .contact-cta-content .cta-icon {
-      font-size: 35px;
-      margin-bottom: 15px;
-    }
-
-    .contact-cta-content h2 {
-      font-size: clamp(23px, 4vw, 32px);
-      font-weight: 800;
-      margin-bottom: 13px;
-    }
-
-    .contact-cta-content p {
-      max-width: 580px;
-      margin: 0 auto 25px;
-      color: rgba(255,255,255,0.85);
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    .contact-cta-content .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 14px 25px;
-      border-radius: 9px;
-      background: white;
-      color: var(--primary-dark);
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 700;
-      transition: 0.3s;
-    }
-
-    .contact-cta-content .btn:hover {
-      background: #eaf1ff;
-      transform: translateY(-3px);
-    }
-
-    /* ================= FOOTER ================= */
-
-    .contact-footer {
-      padding: 45px 7% 20px;
-      background: var(--primary-dark);
-      color: white;
-      text-align: center;
-    }
-
-    .contact-footer h2 {
-      font-size: 24px;
-      font-weight: 700;
-      margin-bottom: 12px;
-    }
-
-    .contact-footer > p {
-      max-width: 650px;
-      margin: 0 auto 22px;
-      color: rgba(255,255,255,0.8);
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    .contact-footer .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 12px 22px;
-      border-radius: 8px;
-      background: white;
-      color: var(--primary-dark);
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 700;
-      transition: 0.3s;
-    }
-
-    .contact-footer .btn:hover {
-      background: #eaf1ff;
-      transform: translateY(-2px);
-    }
-
-    .contact-footer .copy {
-      border-top: 1px solid rgba(255,255,255,0.15);
-      margin-top: 35px;
-      padding-top: 20px;
-      margin-bottom: 0;
-      font-size: 12px;
-    }
-
-    /* ================= RESPONSIVE ================= */
-
-    @media (max-width: 900px) {
-
-      .contact-grid,
-      .why-contact-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .contact-stats {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-    }
-
-    @media (max-width: 550px) {
-
-      .contact-section,
-      .why-contact-section,
-      .contact-stats-section,
-      .contact-cta {
-        padding: 55px 5%;
-      }
-
-      .contact-grid,
-      .why-contact-grid {
-        grid-template-columns: 1fr;
-        gap: 16px;
-      }
-
-      .contact-card,
-      .why-contact-card {
-        padding: 23px 21px;
-      }
-
-      .contact-stats {
-        gap: 12px;
-      }
-
-      .contact-stat {
-        padding: 22px 10px;
-      }
-
-      .contact-stat h3 {
-        font-size: 25px;
-      }
-
-      .contact-cta-content {
-        padding: 35px 20px;
-      }
-
-    }
-
-  </style>
-
+    <!-- Icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
 
-  <!-- ================= HEADER ================= -->
+    <!-- ================= HEADER ================= -->
 
-  <header>
+    <header class="header">
 
-    <nav class="navbar">
+        <nav class="navbar">
 
-      <div class="left-part">
+            <div class="left-part">
 
-        <button class="menu-btn"
-        onclick="toggleMenu()"
-        aria-label="Ouvrir le menu">
+                <button class="menu-btn" onclick="toggleMenu()" aria-label="Ouvrir le menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
 
-          <i class="fa-solid fa-bars"></i>
+                <a href="index.html" class="brand">
+                    <img src="logo.png" class="logo-img" alt="Logo DigitTech">
+                    <span class="logo-text">DigitTech</span>
+                </a>
 
-        </button>
+            </div>
 
-        <img src="logo.png" class="logo-img" alt="Logo DigitTech">
+        </nav>
 
-        <div class="logo-text">
-          DigitTech
+        <!-- MENU LATÉRAL -->
+
+        <div id="sideMenu" class="side-menu">
+
+            <div class="menu-header">
+                <h3>DigitTech</h3>
+                <p>Votre univers de formation digitale</p>
+            </div>
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Accueil
+            </a>
+
+            <a href="formation.html">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Formation
+            </a>
+
+            <a href="groupe-vip.html">
+                <i class="fa-solid fa-crown"></i>
+                Groupe VIP
+            </a>
+
+            <a href="preuves.html">
+                <i class="fa-solid fa-circle-check"></i>
+                Preuves
+            </a>
+
+            <a href="avis.html">
+                <i class="fa-solid fa-star"></i>
+                Avis
+            </a>
+
+            <a href="bonus.html">
+                <i class="fa-solid fa-gift"></i>
+                Bonus
+            </a>
+
+            <a href="faq.html">
+                <i class="fa-solid fa-circle-question"></i>
+                FAQ
+            </a>
+
+            <a href="contact.html" class="active">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+            <div class="menu-footer">
+                <p>© 2026 DigitTech</p>
+            </div>
+
         </div>
 
-      </div>
+    </header>
 
-    </nav>
 
-    <!-- MENU LATÉRAL -->
+    <!-- ================= HERO ================= -->
 
-    <div id="sideMenu" class="side-menu">
+    <section class="hero">
 
-      <a href="index.html">Accueil</a>
-      <a href="formation.html">Formation</a>
-      <a href="groupe-vip.html">Groupe VIP</a>
-      <a href="preuves.html">Preuves</a>
-      <a href="avis.html">Avis</a>
-      <a href="bonus.html">Bonus</a>
-      <a href="faq.html">FAQ</a>
-      <a href="contact.html">Contact</a>
+        <div class="hero-content">
 
-    </div>
+            <span class="hero-tag">
+                <i class="fa-solid fa-headset"></i>
+                Service client DigitTech
+            </span>
 
-  </header>
+            <h1>Contactez DigitTech</h1>
 
-  <!-- ================= HERO ================= -->
+            <h2>Nous sommes à votre écoute</h2>
 
-  <section class="hero">
+            <p class="hero-description">
+                Une question sur une formation ? Besoin d'informations
+                avant de vous inscrire ? Contactez-nous directement via
+                WhatsApp ou rejoignez notre Groupe d'Annonce.
+            </p>
 
-    <div class="overlay">
+            <div class="hero-buttons">
 
-      <h1>Contactez DigitTech</h1>
+                <a href="https://wa.me/22657420577?text=Bonjour%20DigitTech%20!%20Je%20souhaite%20obtenir%20plus%20d'informations%20sur%20vos%20formations."
+                   class="btn-primary"
+                   target="_blank"
+                   rel="noopener noreferrer">
 
-      <h2>Nous sommes à votre écoute</h2>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Nous contacter
 
-      <p>
-        Une question sur une formation ? Besoin d'informations
-        avant de vous inscrire ? Contactez-nous directement via
-        WhatsApp ou rejoignez notre Groupe d'Annonce.
-      </p>
+                </a>
 
-    </div>
+                <a href="#moyens-contact" class="btn-secondary">
+                    Nos moyens de contact
+                </a>
 
-  </section>
+            </div>
 
-  <!-- ================= MOYENS DE CONTACT ================= -->
-
-  <section class="contact-section">
-
-    <div class="contact-heading">
-
-      <span class="contact-label">
-        <i class="fa-solid fa-address-book"></i>
-        Restons en contact
-      </span>
-
-      <h2>Nos moyens de contact</h2>
-
-      <p>
-        Choisissez le moyen qui vous convient pour échanger
-        avec DigitTech et obtenir les informations dont vous avez besoin.
-      </p>
-
-    </div>
-
-    <div class="contact-grid">
-
-      <!-- WHATSAPP -->
-
-      <article class="contact-card">
-
-        <div class="contact-icon">
-          <i class="fa-brands fa-whatsapp"></i>
         </div>
 
-        <h3>WhatsApp</h3>
+    </section>
 
-        <p>
-          Discutez directement avec l'administrateur pour toute
-          demande d'information ou d'inscription.
-        </p>
 
-        <a class="btn"
-        href="https://wa.me/22657420577?text=Bonjour%20DigitTech%20!%20Je%20souhaite%20obtenir%20plus%20d'informations%20sur%20vos%20formations."
-        target="_blank"
-        rel="noopener noreferrer">
+    <!-- ================= MOYENS DE CONTACT ================= -->
 
-          <i class="fa-brands fa-whatsapp"></i>
-          Écrire sur WhatsApp
+    <section class="contact-section" id="moyens-contact">
 
-        </a>
+        <div class="contact-heading">
 
-      </article>
+            <span class="contact-label">
+                <i class="fa-solid fa-address-book"></i>
+                Restons en contact
+            </span>
 
-      <!-- GROUPE D'ANNONCE -->
+            <h2>Nos moyens de contact</h2>
 
-      <article class="contact-card">
+            <p>
+                Choisissez le moyen qui vous convient pour échanger
+                avec DigitTech et obtenir les informations dont
+                vous avez besoin.
+            </p>
 
-        <div class="contact-icon">
-          <i class="fa-solid fa-users"></i>
         </div>
 
-        <h3>Groupe d'Annonce</h3>
+        <div class="contact-grid">
 
-        <p>
-          Recevez gratuitement les annonces, les nouvelles formations
-          et les offres promotionnelles publiées par DigitTech.
-        </p>
+            <!-- WHATSAPP -->
 
-        <a class="btn"
-        href="https://chat.whatsapp.com/FYWNgCwQcP150XDOipoffU?s=cl&p=a&ilr=4"
-        target="_blank"
-        rel="noopener noreferrer">
+            <article class="contact-card">
 
-          <i class="fa-brands fa-whatsapp"></i>
-          Rejoindre le Groupe
+                <div class="contact-icon">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
 
-        </a>
+                <h3>WhatsApp</h3>
 
-      </article>
+                <p>
+                    Discutez directement avec l'administrateur
+                    pour toute demande d'information ou d'inscription.
+                </p>
 
-      <!-- DISPONIBILITÉ -->
+                <a class="btn"
+                   href="https://wa.me/22657420577?text=Bonjour%20DigitTech%20!%20Je%20souhaite%20obtenir%20plus%20d'informations%20sur%20vos%20formations."
+                   target="_blank"
+                   rel="noopener noreferrer">
 
-      <article class="contact-card">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Écrire sur WhatsApp
 
-        <div class="contact-icon">
-          <i class="fa-solid fa-clock"></i>
+                </a>
+
+            </article>
+
+
+            <!-- GROUPE D'ANNONCE -->
+
+            <article class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+
+                <h3>Groupe d'Annonce</h3>
+
+                <p>
+                    Recevez gratuitement les annonces, les nouvelles
+                    formations et les offres promotionnelles
+                    publiées par DigitTech.
+                </p>
+
+                <a class="btn"
+                   href="https://chat.whatsapp.com/FYWNgCwQcP150XDOipoffU?s=cl&p=a&ilr=4"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Rejoindre le Groupe
+
+                </a>
+
+            </article>
+
+
+            <!-- DISPONIBILITÉ -->
+
+            <article class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+
+                <h3>Disponibilité</h3>
+
+                <p>
+                    Notre équipe répond à vos messages dès que possible
+                    afin de vous accompagner dans votre inscription.
+                </p>
+
+                <span class="contact-status">
+                    <i class="fa-solid fa-circle"></i>
+                    Assistance disponible
+                </span>
+
+            </article>
+
         </div>
 
-        <h3>Disponibilité</h3>
+    </section>
 
-        <p>
-          Notre équipe répond à vos messages dès que possible
-          afin de vous accompagner dans votre inscription.
-        </p>
 
-        <span class="contact-status">
-          <i class="fa-solid fa-circle"></i>
-          Assistance disponible
-        </span>
+    <!-- ================= POURQUOI CONTACTER DIGITECH ================= -->
 
-      </article>
+    <section class="why-contact-section">
 
-    </div>
+        <div class="why-contact-heading">
 
-  </section>
+            <span class="contact-label">
+                Votre accompagnement
+            </span>
 
-  <!-- ================= POURQUOI NOUS CONTACTER ================= -->
+            <h2>Pourquoi contacter DigitTech ?</h2>
 
-  <section class="why-contact-section">
+            <p>
+                Nous sommes disponibles pour vous guider à chaque
+                étape de votre parcours de formation.
+            </p>
 
-    <div class="why-contact-heading">
-
-      <h2>Pourquoi contacter DigitTech ?</h2>
-
-      <p>
-        Nous sommes disponibles pour vous guider à chaque étape
-        de votre parcours de formation.
-      </p>
-
-    </div>
-
-    <div class="why-contact-grid">
-
-      <article class="why-contact-card">
-
-        <div class="why-icon">
-          <i class="fa-solid fa-graduation-cap"></i>
         </div>
 
-        <h3>Informations</h3>
+        <div class="why-contact-grid">
 
-        <p>
-          Posez toutes vos questions sur nos formations,
-          les programmes et les compétences à acquérir.
-        </p>
+            <!-- INFORMATIONS -->
 
-      </article>
+            <article class="why-contact-card">
 
-      <article class="why-contact-card">
+                <div class="why-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
 
-        <div class="why-icon">
-          <i class="fa-solid fa-user-check"></i>
+                <h3>Informations</h3>
+
+                <p>
+                    Posez toutes vos questions sur nos formations,
+                    les programmes et les compétences à acquérir.
+                </p>
+
+            </article>
+
+
+            <!-- INSCRIPTION -->
+
+            <article class="why-contact-card">
+
+                <div class="why-icon">
+                    <i class="fa-solid fa-user-check"></i>
+                </div>
+
+                <h3>Inscription</h3>
+
+                <p>
+                    Recevez la procédure d'inscription, les tarifs
+                    et les modalités d'accès aux formations.
+                </p>
+
+            </article>
+
+
+            <!-- ASSISTANCE -->
+
+            <article class="why-contact-card">
+
+                <div class="why-icon">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+
+                <h3>Assistance</h3>
+
+                <p>
+                    Nous vous accompagnons avant, pendant et après
+                    votre formation selon vos besoins.
+                </p>
+
+            </article>
+
         </div>
 
-        <h3>Inscription</h3>
+    </section>
 
-        <p>
-          Recevez la procédure d'inscription, les tarifs
-          et les modalités d'accès aux formations.
-        </p>
 
-      </article>
+    <!-- ================= STATISTIQUES ================= -->
 
-      <article class="why-contact-card">
+    <section class="contact-stats-section">
 
-        <div class="why-icon">
-          <i class="fa-solid fa-headset"></i>
+        <div class="contact-stats-heading">
+
+            <span class="contact-label">
+                Notre communauté
+            </span>
+
+            <h2>DigitTech en chiffres</h2>
+
         </div>
 
-        <h3>Assistance</h3>
+        <div class="contact-stats">
 
-        <p>
-          Nous vous accompagnons avant, pendant et après
-          votre formation selon vos besoins.
-        </p>
+            <div class="contact-stat">
+                <h3>500+</h3>
+                <p>Membres</p>
+            </div>
 
-      </article>
+            <div class="contact-stat">
+                <h3>100+</h3>
+                <p>Participants</p>
+            </div>
 
-    </div>
+            <div class="contact-stat">
+                <h3>24/7</h3>
+                <p>Assistance</p>
+            </div>
 
-  </section>
+            <div class="contact-stat">
+                <h3>100%</h3>
+                <p>Accompagnement</p>
+            </div>
 
-  <!-- ================= STATISTIQUES ================= -->
+        </div>
 
-  <section class="contact-stats-section">
+    </section>
 
-    <div class="contact-stats-heading">
 
-      <h2>DigitTech en chiffres</h2>
+    <!-- ================= APPEL À L'ACTION ================= -->
 
-    </div>
+    <section class="contact-cta">
 
-    <div class="contact-stats">
+        <div class="contact-cta-content">
 
-      <div class="contact-stat">
+            <div class="cta-icon">
+                <i class="fa-solid fa-rocket"></i>
+            </div>
 
-        <h3>500+</h3>
-        <p>Membres</p>
+            <h2>Rejoignez DigitTech dès aujourd'hui</h2>
 
-      </div>
+            <p>
+                Nous serons heureux de vous accompagner dans votre
+                apprentissage de l'Intelligence Artificielle et des
+                compétences digitales.
+            </p>
 
-      <div class="contact-stat">
+            <a class="btn"
+               href="https://wa.me/22657420577?text=Bonjour%20DigitTech%20!%20Je%20souhaite%20m'inscrire%20%C3%A0%20une%20formation."
+               target="_blank"
+               rel="noopener noreferrer">
 
-        <h3>100+</h3>
-        <p>Participants</p>
+                <i class="fa-brands fa-whatsapp"></i>
+                S'inscrire maintenant
 
-      </div>
+            </a>
 
-      <div class="contact-stat">
+        </div>
 
-        <h3>24/7</h3>
-        <p>Assistance</p>
+    </section>
 
-      </div>
 
-      <div class="contact-stat">
+    <!-- ================= FOOTER ================= -->
 
-        <h3>100%</h3>
-        <p>Accompagnement</p>
+    <footer class="footer">
 
-      </div>
+        <div class="footer-content">
 
-    </div>
+            <div class="footer-brand">
 
-  </section>
+                <img src="logo.png" alt="Logo DigitTech">
 
-  <!-- ================= APPEL FINAL ================= -->
+                <h3>DigitTech</h3>
 
-  <section class="contact-cta">
+                <p>
+                    DigitTech vous accompagne dans votre apprentissage
+                    de l'Intelligence Artificielle et des outils digitaux.
+                </p>
 
-    <div class="contact-cta-content">
+            </div>
 
-      <div class="cta-icon">
-        <i class="fa-solid fa-rocket"></i>
-      </div>
+            <div class="footer-links">
 
-      <h2>Rejoignez DigitTech dès aujourd'hui</h2>
+                <a href="index.html">Accueil</a>
+                <a href="formation.html">Formations</a>
+                <a href="groupe-vip.html">Groupe VIP</a>
+                <a href="preuves.html">Preuves</a>
+                <a href="avis.html">Avis</a>
+                <a href="bonus.html">Bonus</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
 
-      <p>
-        Nous serons heureux de vous accompagner dans votre
-        apprentissage de l'Intelligence Artificielle et des
-        compétences digitales.
-      </p>
+            </div>
 
-      <a class="btn"
-      href="https://wa.me/22657420577?text=Bonjour%20DigitTech%20!%20Je%20souhaite%20m'inscrire%20%C3%A0%20une%20formation."
-      target="_blank"
-      rel="noopener noreferrer">
+        </div>
+
+        <div class="footer-bottom">
+
+            <p class="copy">
+                © 2026 DigitTech • Tous droits réservés
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= WHATSAPP FLOTTANT ================= -->
+
+    <a class="floating"
+       href="https://wa.me/22657420577"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Contacter DigitTech sur WhatsApp">
 
         <i class="fa-brands fa-whatsapp"></i>
-        S'inscrire
-
-      </a>
-
-    </div>
-
-  </section>
-
-  <!-- ================= FOOTER ================= -->
-
-  <footer class="contact-footer">
-
-    <h2>Merci pour votre confiance</h2>
-
-    <p>
-      DigitTech vous accompagne dans votre apprentissage
-      de l'Intelligence Artificielle et des outils digitaux.
-    </p>
-
-    <a class="btn"
-    href="https://chat.whatsapp.com/FYWNgCwQcP150XDOipoffU?s=cl&p=a&ilr=4"
-    target="_blank"
-    rel="noopener noreferrer">
-
-      <i class="fa-brands fa-whatsapp"></i>
-      Rejoindre le Groupe d'Annonce
 
     </a>
 
-    <p class="copy">
-      © 2026 DigitTech • Tous droits réservés
-    </p>
 
-  </footer>
+    <!-- JAVASCRIPT COMMUN -->
 
-  <!-- ================= WHATSAPP FLOTTANT ================= -->
-
-  <a class="floating"
-  href="https://wa.me/22657420577"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Contacter DigitTech sur WhatsApp">
-
-    <i class="fa-brands fa-whatsapp"></i>
-
-  </a>
-
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
