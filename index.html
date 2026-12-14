@@ -1,90 +1,444 @@
-<!DOCTYPE html>  <html lang="fr">  <head>  <meta charset="UTF-8">  
-<meta name="viewport" content="width=device-width, initial-scale=1.0">  <meta name="description" content="DigitTech - Formation en création de contenu, intelligence artificielle, design et compétences digitales au Burkina Faso.">  
-<meta name="keywords" content="formation IA, Canva, création vidéo, DigitTech, Burkina Faso">  
-<meta name="author" content="DigitTech">  <link rel="icon" href="logo.png">  <title>DigitTech | Accueil</title>  <link rel="stylesheet" href="style.css">  <link rel="preconnect" href="https://fonts.googleapis.com">  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">  <link rel="stylesheet"  
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">  <meta name="google-site-verification" content="GcrLkKcwO7kmM07BwIQ-VLlIinz13vASOGLwvqbWff8" />  </head>  <body>  <!-- ================= HEADER ================= -->  <header>  <nav class="navbar">  <div class="left-part">  <button class="menu-btn" onclick="toggleMenu()">  
-☰  
-</button>  <img src="logo.png"  
-alt="DigitTech"  
-class="logo-img">
 
-<div class="logo-text">  
-DigitTech  
-</div>  </div>  </nav>  <!-- MENU VERTICAL -->  <div id="sideMenu" class="side-menu">  <a href="index.html"> Accueil</a>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<a href="formation.html"> Formations</a>
+    <meta name="description" content="DigitTech : développez vos compétences en intelligence artificielle, création de contenu et business digital grâce à des formations pratiques.">
 
-<a href="groupe-vip.html"> Groupe VIP</a>
+    <meta name="keywords" content="DigitTech, formation IA, Canva, création vidéo, business digital, Burkina Faso">
+    <meta name="author" content="DigitTech">
 
-<a href="preuves.html"> Preuves</a>
+    <meta name="theme-color" content="#f5f9ff">
 
-<a href="avis.html"> Avis</a>
+    <link rel="icon" href="logo.png">
 
-<a href="bonus.html"> Bonus</a>
+    <title>DigitTech | Apprenez, créez et développez</title>
 
-<a href="faq.html"> FAQ</a>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<a href="contact.html"> Contact</a>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-</div>  </header>  <!-- ================= HERO ================= -->  <section class="hero">  <div class="overlay">  <section class="video-accueil">  
-  <video  
-    src="DigitTech_ccueil.mp4"  
-    poster="DigitTech_poster.jpg"  
-    autoplay muted loop playsinline controls  
-    preload="metadata">  
-  </video>  
-</section>  <h1> DigitTech</h1>  <h2>Formation en Intelligence Artificielle</h2>  <p>  Développez des compétences recherchées grâce à nos formations pratiques en Intelligence Artificielle.
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-Apprenez à créer du contenu professionnel, trouvez des clients et développez votre activité avec un accompagnement personnalisé.
+    <link rel="stylesheet" href="style.css">
 
-</p>  <a class="btn"
+    <meta name="google-site-verification" content="GcrLkKcwO7kmM07BwIQ-VLlIinz13vASOGLwvqbWff8">
+</head>
 
-href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+<body>
 
-target="_blank">
+<!-- ================= HEADER ================= -->
 
-Rejoindre le Groupe d'Annonce
+<header class="header">
+    <nav class="navbar">
 
-</a>  </div>  </section>  <!-- ================= DESCRIPTION ================= -->  <section>  <h2>Pourquoi choisir DigitTech ?</h2>  <div class="cards">  <div class="card">  <i class="fa-solid fa-graduation-cap"></i>
+        <div class="left-part">
+            <button class="menu-btn" onclick="toggleMenu()" aria-label="Ouvrir le menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
 
-<h3>Formation pratique</h3>  <p>  Des formations simples, concrètes et accessibles même aux débutants.
+            <a href="index.html" class="brand">
+                <img src="logo.png" alt="Logo DigitTech" class="logo-img">
+                <span class="logo-text">Digit<span>Tech</span></span>
+            </a>
+        </div>
 
-</p>  </div>  <div class="card">  <i class="fa-solid fa-robot"></i>
+        <a href="formation.html" class="nav-cta">
+            Découvrir les formations
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
 
-<h3>Intelligence Artificielle</h3>  <p>  Apprenez les meilleurs outils IA utilisés aujourd'hui.
+    </nav>
 
-</p>  </div>  <div class="card">  <i class="fa-solid fa-chart-line"></i>
+    <!-- MENU LATERAL -->
 
-<h3>Compétences rentables</h3>  <p>  Transformez vos compétences en véritables opportunités de revenus.
+    <div id="sideMenu" class="side-menu">
 
-</p>  </div>  </div>  </section>  <!-- ================= SERVICES ================= -->  <section>  <h2>Nos accompagnements</h2>  <div class="cards">  <div class="card"  
-onclick="openModal('supportModal')">  <i class="fa-solid fa-headset"></i>
+        <div class="menu-header">
+            <img src="logo.png" alt="DigitTech">
+            <h3>DigitTech</h3>
+        </div>
 
-<h3>Assistance</h3>  <p>  Un accompagnement personnalisé pendant toute votre formation.
+        <a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a>
+        <a href="formation.html"><i class="fa-solid fa-graduation-cap"></i> Formations</a>
+        <a href="groupe-vip.html"><i class="fa-solid fa-crown"></i> Groupe VIP</a>
+        <a href="preuves.html"><i class="fa-solid fa-circle-check"></i> Nos résultats</a>
+        <a href="avis.html"><i class="fa-solid fa-star"></i> Témoignages</a>
+        <a href="bonus.html"><i class="fa-solid fa-gift"></i> Bonus</a>
+        <a href="faq.html"><i class="fa-solid fa-circle-question"></i> FAQ</a>
+        <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
 
-</p>  </div>  <div class="card"  
-onclick="openModal('clientModal')">  <i class="fa-solid fa-users"></i>
+        <div class="menu-footer">
+            <p>Apprenez. Créez. Évoluez.</p>
+            <span>© 2026 DigitTech</span>
+        </div>
 
-<h3>Trouver des clients</h3>  <p>  Découvrez les meilleures méthodes pour trouver rapidement vos premiers clients.
+    </div>
+</header>
 
-</p>  </div>  </div>  </section>  <!-- ================= STATS ================= -->  <section class="stats">  <div>  <h1>500+</h1>  <p>Membres</p>  </div>  <div>  <h1>1000+</h1>  <p>Prompts IA</p>  </div>  <div>  <h1>50+</h1>  <p>Modules</p>  </div>  <div>  <h1>24/7</h1>  <p>Assistance</p>  </div>  </section>  <!-- ================= FOOTER ================= -->  <footer>  <h2> Rejoignez notre communauté</h2>  <p>  Recevez gratuitement toutes les nouveautés, les offres et les prochaines formations.
 
-</p>  <a class="btn"
+<!-- ================= HERO ================= -->
 
-href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+<main>
 
-target="_blank">
+<section class="hero">
 
-Rejoindre le Groupe d'Annonce
+    <div class="hero-content">
 
-</a>  <p class="copy">  © 2026 DigitTech • Tous droits réservés
+        <span class="hero-tag">
+            <i class="fa-solid fa-bolt"></i>
+            L'avenir du digital commence ici
+        </span>
 
-</p>  </footer>  <!-- Bouton WhatsApp -->  <a class="floating"
+        <h1>
+            Transformez vos idées en
+            <span>opportunités digitales.</span>
+        </h1>
 
-href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+        <p class="hero-description">
+            Découvrez l'univers de l'intelligence artificielle,
+            apprenez à créer du contenu professionnel et développez
+            des compétences pour réussir dans le monde numérique.
+        </p>
 
-target="_blank">
+        <div class="hero-buttons">
 
-<i class="fa-brands fa-whatsapp"></i>
+            <a href="formation.html" class="btn-primary">
+                Explorer les formations
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
 
-</a>  <!-- SCRIPT -->  <script src="script.js"></script>  </body>  </html>
+            <a href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+               target="_blank" rel="noopener noreferrer"
+               class="btn-secondary">
+                <i class="fa-brands fa-whatsapp"></i>
+                Notre communauté
+            </a>
+
+        </div>
+
+        <div class="hero-trust">
+            <i class="fa-solid fa-circle-check"></i>
+            Formations accessibles aux débutants
+        </div>
+
+    </div>
+
+    <!-- VIDEO PRESENTATION -->
+
+    <div class="hero-media">
+
+        <div class="video-container">
+
+            <video
+                src="DigitTech_ccueil.mp4"
+                poster="DigitTech_poster.jpg"
+                autoplay
+                muted
+                loop
+                playsinline
+                controls
+                preload="metadata">
+            </video>
+
+        </div>
+
+        <div class="video-caption">
+            <i class="fa-solid fa-play"></i>
+            Découvrez l'expérience DigitTech
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= AVANTAGES ================= -->
+
+<section class="section benefits">
+
+    <div class="section-heading">
+
+        <span class="section-tag">POURQUOI DIGITTECH ?</span>
+
+        <h2>Plus qu'une formation,<br>
+            <span>un véritable accompagnement.</span>
+        </h2>
+
+        <p>
+            Nous vous aidons à apprendre, pratiquer et développer
+            vos compétences dans le monde digital.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <article class="card">
+
+            <div class="card-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <h3>Apprentissage pratique</h3>
+
+            <p>
+                Des formations accessibles, des explications simples
+                et des exercices pour progresser efficacement.
+            </p>
+
+        </article>
+
+
+        <article class="card">
+
+            <div class="card-icon">
+                <i class="fa-solid fa-robot"></i>
+            </div>
+
+            <h3>Maîtrise de l'IA</h3>
+
+            <p>
+                Découvrez les outils d'intelligence artificielle
+                et apprenez à les utiliser pour créer.
+            </p>
+
+        </article>
+
+
+        <article class="card">
+
+            <div class="card-icon">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+
+            <h3>Développement digital</h3>
+
+            <p>
+                Développez des compétences utiles pour vos projets,
+                vos activités et vos opportunités professionnelles.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ACCOMPAGNEMENT ================= -->
+
+<section class="section services">
+
+    <div class="section-heading">
+
+        <span class="section-tag">ALLER PLUS LOIN</span>
+
+        <h2>Votre réussite ne s'arrête pas à la formation.</h2>
+
+        <p>
+            Bénéficiez de conseils et d'un accompagnement
+            pour mieux exploiter vos nouvelles compétences.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <article class="card service-card"
+                 onclick="openModal('supportModal')">
+
+            <div class="card-icon">
+                <i class="fa-solid fa-headset"></i>
+            </div>
+
+            <h3>Assistance personnalisée</h3>
+
+            <p>
+                Posez vos questions et bénéficiez d'un
+                accompagnement pendant votre apprentissage.
+            </p>
+
+            <span class="card-link">
+                En savoir plus
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </article>
+
+
+        <article class="card service-card"
+                 onclick="openModal('clientModal')">
+
+            <div class="card-icon">
+                <i class="fa-solid fa-users"></i>
+            </div>
+
+            <h3>Trouver des clients</h3>
+
+            <p>
+                Découvrez des méthodes pour présenter vos services,
+                attirer des clients et développer votre activité.
+            </p>
+
+            <span class="card-link">
+                En savoir plus
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= STATISTIQUES ================= -->
+
+<section class="stats-section">
+
+    <div class="stats-heading">
+        <span>NOTRE COMMUNAUTÉ</span>
+        <h2>DigitTech en quelques chiffres</h2>
+    </div>
+
+    <div class="stats">
+
+        <div class="stat-item">
+            <h3>500+</h3>
+            <p>Membres</p>
+        </div>
+
+        <div class="stat-item">
+            <h3>1000+</h3>
+            <p>Prompts IA</p>
+        </div>
+
+        <div class="stat-item">
+            <h3>50+</h3>
+            <p>Modules</p>
+        </div>
+
+        <div class="stat-item">
+            <h3>24/7</h3>
+            <p>Assistance</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= APPEL A L'ACTION ================= -->
+
+<section class="community">
+
+    <div class="community-content">
+
+        <span class="section-tag">REJOIGNEZ-NOUS</span>
+
+        <h2>
+            Le monde évolue.<br>
+            Vos compétences aussi.
+        </h2>
+
+        <p>
+            Rejoignez la communauté DigitTech pour recevoir
+            gratuitement nos actualités, nos offres et les
+            prochaines opportunités de formation.
+        </p>
+
+        <a href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn-primary">
+
+            <i class="fa-brands fa-whatsapp"></i>
+            Rejoindre le groupe d'annonce
+
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+
+            <div class="brand">
+                <img src="logo.png" alt="DigitTech">
+                <span>Digit<span>Tech</span></span>
+            </div>
+
+            <p>
+                Apprendre aujourd'hui, créer demain
+                et construire son avenir dans le digital.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Navigation</h3>
+
+            <a href="index.html">Accueil</a>
+            <a href="formation.html">Formations</a>
+            <a href="groupe-vip.html">Groupe VIP</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Découvrir</h3>
+
+            <a href="preuves.html">Nos résultats</a>
+            <a href="avis.html">Témoignages</a>
+            <a href="bonus.html">Bonus</a>
+            <a href="faq.html">Questions fréquentes</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>© 2026 DigitTech. Tous droits réservés.</p>
+
+        <span>Apprenez. Créez. Évoluez.</span>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= WHATSAPP FLOTTANT ================= -->
+
+<a class="floating"
+   href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Rejoindre DigitTech sur WhatsApp">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+
+<!-- ================= SCRIPTS ================= -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
