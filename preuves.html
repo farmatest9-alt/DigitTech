@@ -1,106 +1,586 @@
-<!DOCTYPE html>  <html lang="fr">  <head>  <meta charset="UTF-8">  
-<meta name="viewport" content="width=device-width, initial-scale=1.0">  <title>Preuves | DigitTech</title>  <link rel="stylesheet" href="style.css">  <link rel="preconnect" href="https://fonts.googleapis.com">  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">  <link rel="stylesheet"  
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">  </head>  <body>  <header>  <nav class="navbar">  <div class="left-part">  <button class="menu-btn" onclick="toggleMenu()">  
-☰  
-</button>  <img src="logo.png" class="logo-img" alt="Logo">  <div class="logo-text">  
-DigitTech  
-</div>  </div>  </nav>  <!-- MENU -->  <div id="sideMenu" class="side-menu">  <a href="index.html"> Accueil</a>
 
-<a href="formation.html"> Formation</a>
+<!DOCTYPE html>
+<html lang="fr">
 
-<a href="groupe-vip.html"> Groupe VIP</a>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<a href="preuves.html"> Preuves</a>
+    <meta name="description" content="Découvrez les preuves de formation, les inscriptions, les témoignages visuels et l'accompagnement DigitTech.">
 
-<a href="avis.html"> Avis</a>
+    <meta name="author" content="DigitTech">
+    <meta name="theme-color" content="#f5f9ff">
 
-<a href="bonus.html"> Bonus</a>
+    <link rel="icon" href="logo.png">
 
-<a href="faq.html"> FAQ</a>
+    <title>Nos résultats | DigitTech</title>
 
-<a href="contact.html"> Contact</a>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-</div>  </header>  <section class="hero">  <div class="overlay">  <h1>📹 Preuves de nos formations</h1>  <h2>Des résultats concrets</h2>  <p>  Découvrez quelques preuves d'inscription, d'intégration au Groupe VIP et de remise des supports de formation.
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-Notre priorité est d'offrir un accompagnement sérieux à chaque participant.
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-</p>  </div>  </section>  <!-- ================= VIDEOS ================= -->  <section>  <h2>🎬 Vidéos de preuves</h2>  <div class="cards">  <div class="card">  
-    <video controls>  
-        <source src="recep.mp4" type="video/mp4">  
-    </video>  
+    <link rel="stylesheet" href="style.css">
+</head>
 
-    <h3>Participant 1</h3>  
+<body>
 
-    <p>Réception du support de formation.</p>  
-</div>  
+<!-- ================= HEADER ================= -->
 
-<div class="card">  
-    <video controls>  
-        <source src="integra.mp4" type="video/mp4">  
-    </video>  
+<header class="header">
 
-    <h3>Participant 2</h3>  
+    <nav class="navbar">
 
-    <p>Intégration dans le Groupe VIP.</p>  
-</div>  
+        <div class="left-part">
 
-<div class="card">  
-    <video controls>  
-        <source src="accompagnement.mp4" type="video/mp4">  
-    </video>  
+            <button class="menu-btn"
+                    onclick="toggleMenu()"
+                    aria-label="Ouvrir le menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
 
-    <h3>Participant 3</h3>  
+            <a href="index.html" class="brand">
 
-    <p>Accompagnement après inscription.</p>  
-</div>
+                <img src="logo.png"
+                     class="logo-img"
+                     alt="DigitTech">
 
-</div>  </section>  <!-- ================= CAPTURES ================= -->  <section>  <h2>📸 Captures d'écran</h2>  <div class="gallery">  <img src="preuve1.jpg" alt="Preuve 1">  <img src="preuve2.jpg" alt="Preuve 2">  <img src="preuve3.jpg" alt="Preuve 3">  <img src="part2.jpg" alt="Preuve 4">  </div>  </section>  <!-- ================= ETAPES ================= -->  <section>  <h2>📌 Comment ça fonctionne ?</h2>  <div class="cards">  <div class="card">  <i class="fa-solid fa-users"></i>
+                <span class="logo-text">
+                    Digit<span>Tech</span>
+                </span>
 
-<h3>1. Groupe d'Annonce</h3>  <p>  Rejoignez gratuitement notre groupe d'annonces WhatsApp.
+            </a>
 
-</p>  </div>  <div class="card">  <i class="fa-solid fa-comments"></i>
+        </div>
 
-<h3>2. Contact privé</h3>  <p>  Écrivez à l'administrateur pour recevoir les informations d'inscription.
+        <a href="formation.html" class="nav-cta">
+            Nos formations
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
 
-</p>  </div>  <div class="card">  <i class="fa-solid fa-credit-card"></i>
+    </nav>
 
-<h3>3. Validation</h3>  <p>  Après validation, vous recevez les supports de formation.
 
-</p>  </div>  <div class="card">  <i class="fa-solid fa-lock"></i>
+    <!-- MENU LATERAL -->
 
-<h3>4. Groupe VIP</h3>  <p>  Vous êtes ajouté au Groupe VIP et bénéficiez de l'accompagnement.
+    <div id="sideMenu" class="side-menu">
 
-</p>  </div>  </div>  </section>  <!-- ================= BOUTON ================= -->  <section style="text-align:center;">  <h2> Rejoignez la prochaine session</h2>  <p>  Vous souhaitez bénéficier des mêmes avantages ?
+        <div class="menu-header">
+            <img src="logo.png" alt="DigitTech">
+            <h3>DigitTech</h3>
+        </div>
 
-Inscrivez-vous dès aujourd'hui.
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i> Accueil
+        </a>
 
-</p>  <br>  <a class="btn"
+        <a href="formation.html">
+            <i class="fa-solid fa-graduation-cap"></i> Formations
+        </a>
 
-href="https://wa.me/22657420577?text=Bonjour%20DigitTech%20!%20Je%20souhaite%20m'inscrire%20à%20une%20formation.%20Merci%20de%20m'indiquer%20la%20procédure."
+        <a href="groupe-vip.html">
+            <i class="fa-solid fa-crown"></i> Groupe VIP
+        </a>
 
-target="_blank">
+        <a href="preuves.html">
+            <i class="fa-solid fa-circle-check"></i> Nos résultats
+        </a>
 
-📲 S'inscrire
+        <a href="avis.html">
+            <i class="fa-solid fa-star"></i> Avis
+        </a>
 
-</a>  </section>  <footer>  <h2>Merci pour votre confiance ❤️</h2>  <p>  DigitTech accompagne chaque participant jusqu'à sa réussite.
+        <a href="bonus.html">
+            <i class="fa-solid fa-gift"></i> Bonus
+        </a>
 
-</p>  <a class="btn"
+        <a href="faq.html">
+            <i class="fa-solid fa-circle-question"></i> FAQ
+        </a>
 
-href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+        <a href="contact.html">
+            <i class="fa-solid fa-envelope"></i> Contact
+        </a>
 
-target="_blank">
+        <div class="menu-footer">
+            <p>Apprenez. Créez. Évoluez.</p>
+            <span>© 2026 DigitTech</span>
+        </div>
 
-Rejoindre le Groupe d'Annonce
+    </div>
 
-</a>  <p class="copy">  © 2026 DigitTech • Tous droits réservés
+</header>
 
-</p>  </footer>  <a class="floating"
 
-href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+<main>
 
-target="_blank">
+<!-- ================= HERO ================= -->
 
-<i class="fa-brands fa-whatsapp"></i>
+<section class="hero proof-hero">
 
-</a>  <script src="script.js"></script>  </body>  
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            <i class="fa-solid fa-shield-halved"></i>
+            Transparence et confiance
+        </span>
+
+        <h1>
+            Nos actions parlent
+            <span>pour nous.</span>
+        </h1>
+
+        <p class="hero-description">
+
+            Découvrez des aperçus de nos activités :
+            inscriptions, réception des supports,
+            intégration au Groupe VIP et accompagnement
+            de nos participants.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#videos" class="btn-primary">
+                Voir les preuves
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+
+            <a href="https://wa.me/22657420577?text=Bonjour%20DigitTech%20!%20Je%20souhaite%20avoir%20des%20informations%20sur%20vos%20formations."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn-secondary">
+
+                <i class="fa-brands fa-whatsapp"></i>
+                Nous contacter
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= INTRODUCTION ================= -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span class="section-tag">LA PREUVE PAR L'ACTION</span>
+
+        <h2>Découvrez notre fonctionnement.</h2>
+
+        <p>
+            Derrière chaque inscription, il y a un processus
+            d'accueil, de transmission des supports et
+            d'accompagnement.
+        </p>
+
+    </div>
+
+    <div class="proof-highlights">
+
+        <div class="highlight-item">
+            <i class="fa-solid fa-user-check"></i>
+            <span>Inscriptions</span>
+        </div>
+
+        <div class="highlight-item">
+            <i class="fa-solid fa-folder-open"></i>
+            <span>Supports de formation</span>
+        </div>
+
+        <div class="highlight-item">
+            <i class="fa-solid fa-people-group"></i>
+            <span>Communauté VIP</span>
+        </div>
+
+        <div class="highlight-item">
+            <i class="fa-solid fa-headset"></i>
+            <span>Accompagnement</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= VIDEOS ================= -->
+
+<section class="section proof-videos" id="videos">
+
+    <div class="section-heading">
+
+        <span class="section-tag">EN IMAGES ET EN VIDÉOS</span>
+
+        <h2>Des preuves concrètes.</h2>
+
+        <p>
+            Découvrez quelques exemples de réception
+            des supports et d'intégration de nos participants.
+        </p>
+
+    </div>
+
+
+    <div class="cards">
+
+        <!-- VIDEO 1 -->
+
+        <article class="card proof-card">
+
+            <div class="proof-video">
+
+                <video controls preload="metadata"
+                       poster="DigitTech_poster.jpg">
+
+                    <source src="recep.mp4" type="video/mp4">
+
+                    Votre navigateur ne prend pas en charge la vidéo.
+
+                </video>
+
+            </div>
+
+            <div class="proof-card-content">
+
+                <span class="proof-label">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Réception
+                </span>
+
+                <h3>Réception des supports</h3>
+
+                <p>
+                    Aperçu de la réception des supports
+                    de formation après inscription.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 2 -->
+
+        <article class="card proof-card">
+
+            <div class="proof-video">
+
+                <video controls preload="metadata">
+
+                    <source src="integra.mp4" type="video/mp4">
+
+                    Votre navigateur ne prend pas en charge la vidéo.
+
+                </video>
+
+            </div>
+
+            <div class="proof-card-content">
+
+                <span class="proof-label">
+                    <i class="fa-solid fa-users"></i>
+                    Communauté
+                </span>
+
+                <h3>Intégration au Groupe VIP</h3>
+
+                <p>
+                    Découvrez l'intégration d'un participant
+                    dans notre espace privé.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 3 -->
+
+        <article class="card proof-card">
+
+            <div class="proof-video">
+
+                <video controls preload="metadata">
+
+                    <source src="accompagnement.mp4" type="video/mp4">
+
+                    Votre navigateur ne prend pas en charge la vidéo.
+
+                </video>
+
+            </div>
+
+            <div class="proof-card-content">
+
+                <span class="proof-label">
+                    <i class="fa-solid fa-headset"></i>
+                    Assistance
+                </span>
+
+                <h3>Accompagnement</h3>
+
+                <p>
+                    Un aperçu de notre accompagnement
+                    après l'inscription.
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= GALERIE ================= -->
+
+<section class="section proof-gallery-section">
+
+    <div class="section-heading">
+
+        <span class="section-tag">GALERIE DIGITECH</span>
+
+        <h2>Quelques instants de notre activité.</h2>
+
+        <p>
+            Retrouvez quelques captures illustrant
+            les différentes étapes de nos formations.
+        </p>
+
+    </div>
+
+    <div class="gallery">
+
+        <img src="preuve1.jpg" alt="Capture de preuve DigitTech" loading="lazy">
+
+        <img src="preuve2.jpg" alt="Capture de réception de formation" loading="lazy">
+
+        <img src="preuve3.jpg" alt="Capture de participation" loading="lazy">
+
+        <img src="part2.jpg" alt="Capture d'activité DigitTech" loading="lazy">
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROCESSUS ================= -->
+
+<section class="section process-section">
+
+    <div class="section-heading">
+
+        <span class="section-tag">COMMENT NOUS REJOINDRE ?</span>
+
+        <h2>Un processus simple en 4 étapes.</h2>
+
+        <p>
+            De votre premier contact jusqu'à votre intégration,
+            nous vous guidons à chaque étape.
+        </p>
+
+    </div>
+
+
+    <div class="process-grid">
+
+        <article class="process-card">
+
+            <div class="process-number">01</div>
+
+            <div class="card-icon">
+                <i class="fa-solid fa-users"></i>
+            </div>
+
+            <h3>Groupe d'annonce</h3>
+
+            <p>
+                Rejoignez gratuitement notre groupe WhatsApp
+                pour découvrir nos actualités et nos offres.
+            </p>
+
+        </article>
+
+
+        <article class="process-card">
+
+            <div class="process-number">02</div>
+
+            <div class="card-icon">
+                <i class="fa-solid fa-comments"></i>
+            </div>
+
+            <h3>Contact privé</h3>
+
+            <p>
+                Échangez avec l'administration pour obtenir
+                les informations relatives à votre formation.
+            </p>
+
+        </article>
+
+
+        <article class="process-card">
+
+            <div class="process-number">03</div>
+
+            <div class="card-icon">
+                <i class="fa-solid fa-credit-card"></i>
+            </div>
+
+            <h3>Validation</h3>
+
+            <p>
+                Suivez la procédure communiquée par
+                l'administration pour valider votre inscription.
+            </p>
+
+        </article>
+
+
+        <article class="process-card">
+
+            <div class="process-number">04</div>
+
+            <div class="card-icon">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <h3>Accès VIP</h3>
+
+            <p>
+                Recevez vos supports et rejoignez votre
+                espace privé selon les modalités de la formation.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="community proof-cta">
+
+    <div class="community-content">
+
+        <span class="section-tag">C'EST À VOTRE TOUR</span>
+
+        <h2>
+            Et si votre parcours<br>
+            commençait aujourd'hui ?
+        </h2>
+
+        <p>
+            Vous souhaitez apprendre, développer vos compétences
+            et découvrir nos formations ?
+            Notre équipe est disponible pour vous orienter.
+        </p>
+
+        <a class="btn-primary"
+           href="https://wa.me/22657420577?text=Bonjour%20DigitTech%20!%20Je%20souhaite%20m'inscrire%20à%20une%20formation.%20Merci%20de%20m'indiquer%20la%20procédure."
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <i class="fa-brands fa-whatsapp"></i>
+            Commencer mon inscription
+
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+
+            <div class="brand">
+
+                <img src="logo.png" alt="DigitTech">
+
+                <span>Digit<span>Tech</span></span>
+
+            </div>
+
+            <p>
+                Apprendre aujourd'hui, créer demain
+                et construire son avenir dans le digital.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Navigation</h3>
+
+            <a href="index.html">Accueil</a>
+            <a href="formation.html">Formations</a>
+            <a href="groupe-vip.html">Groupe VIP</a>
+            <a href="preuves.html">Nos résultats</a>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Informations</h3>
+
+            <a href="avis.html">Avis</a>
+            <a href="bonus.html">Bonus</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>© 2026 DigitTech. Tous droits réservés.</p>
+
+        <span>Apprenez. Créez. Évoluez.</span>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= WHATSAPP ================= -->
+
+<a class="floating"
+   href="https://wa.me/22657420577"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contacter DigitTech sur WhatsApp">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+
+<!-- ================= SCRIPT ================= -->
+
+<script src="script.js"></script>
+
+</body>
 </html>
