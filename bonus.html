@@ -1,79 +1,461 @@
-<!DOCTYPE html>  <html lang="fr">  <head>  <meta charset="UTF-8">  
-<meta name="viewport" content="width=device-width, initial-scale=1.0">  <title>Bonus | DigitTech</title>  <link rel="stylesheet" href="style.css">  <link rel="preconnect" href="https://fonts.googleapis.com">  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">  <link rel="stylesheet"  
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">  </head>  <body>  <header>  <nav class="navbar">  <div class="left-part">  <button class="menu-btn" onclick="toggleMenu()">  
-☰  
-</button>  <img src="logo.png" class="logo-img" alt="Logo DigitTech">  <div class="logo-text">  
-DigitTech  
-</div>  </div>  </nav>  <div id="sideMenu" class="side-menu">  <a href="index.html"> Accueil</a>
 
-<a href="formation.html"> Formation</a>
+<!DOCTYPE html>
+<html lang="fr">
 
-<a href="groupe-vip.html"> Groupe VIP</a>
+<head>
 
-<a href="preuves.html"> Preuves</a>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<a href="avis.html"> Avis</a>
+    <meta name="theme-color" content="#102F68">
+    <meta name="description" content="Découvrez les bonus offerts avec les formations DigitTech : prompts IA, compte Telegram, supports, Groupe VIP et assistance.">
 
-<a href="bonus.html"> Bonus</a>
+    <title>Bonus offerts | DigitTech</title>
 
-<a href="faq.html"> FAQ</a>
+    <!-- CSS commun -->
+    <link rel="stylesheet" href="style.css">
 
-<a href="contact.html"> Contact</a>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-</div>  </header>  <section class="hero">  <div class="overlay">  <h1>🎁 Bonus Offerts</h1>  <h2>Encore plus de valeur avec DigitTech</h2>  <p>  En rejoignant une formation DigitTech, vous bénéficiez de plusieurs bonus pour accélérer votre apprentissage.
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-</p>  </div>  </section>  <section>  <h2>🎁 Vos Bonus</h2>  <div class="cards">  <div class="card">  <i class="fa-solid fa-file-code"></i>
+</head>
 
-<h3>500 Prompts IA</h3>  <p>  Recevez plus de 500 prompts professionnels pour créer des images, vidéos, musiques, affiches, logos et contenus avec l'Intelligence Artificielle.
+<body>
 
-</p>  </div>  <div class="card">  <i class="fa-brands fa-telegram"></i>
+    <!-- ================= HEADER ================= -->
 
-<h3>Compte Telegram offert</h3>  <p>  Recevez gratuitement un compte Telegram prêt à l'emploi afin de profiter des fonctionnalités de la plateforme et faciliter vos échanges.
+    <header class="header">
 
-</p>  </div>  <div class="card">  <i class="fa-solid fa-book"></i>
+        <nav class="navbar">
 
-<h3>Support de formation</h3>  <p>  Après votre inscription, vous recevez votre support de formation pour apprendre étape par étape.
+            <div class="left-part">
 
-</p>  </div>  <div class="card">  <i class="fa-solid fa-users"></i>
+                <button class="menu-btn"
+                        onclick="toggleMenu()"
+                        aria-label="Ouvrir le menu">
 
-<h3>Accès au Groupe VIP</h3>  <p>  Vous êtes ajouté au Groupe VIP afin de suivre la formation, poser vos questions et échanger avec les autres membres.
+                    <i class="fa-solid fa-bars"></i>
 
-</p>  </div>  <div class="card">  <i class="fa-solid fa-headset"></i>
+                </button>
 
-<h3>Assistance</h3>  <p>  Nous vous accompagnons tout au long de votre apprentissage afin de répondre à vos questions.
+                <a href="index.html" class="brand">
 
-</p>  </div>  <div class="card">  <i class="fa-solid fa-graduation-cap"></i>
+                    <img src="logo.png"
+                         class="logo-img"
+                         alt="Logo DigitTech">
 
-<h3>Accompagnement</h3>  <p>  Des conseils pratiques pour appliquer les notions apprises et progresser sereinement.
+                    <span class="logo-text">DigitTech</span>
 
-</p>  </div>  </div>  </section>  <section>  <h2>📊 Ce que vous obtenez</h2>  <div class="stats">  <div>  <h1>500+</h1>  <p>Prompts IA</p>  </div>  <div>  <h1>6</h1>  <p>Bonus</p>  </div>  <div>  <h1>1</h1>  <p>Groupe VIP</p>  </div>  <div>  <h1>24/7</h1>  <p>Assistance</p>  </div>  </div>  </section>  <section style="text-align:center;">  <h2> Profitez de tous ces bonus</h2>  <p>  Inscrivez-vous dès maintenant pour accéder à votre formation et recevoir tous les bonus.
+                </a>
 
-</p>  <br>  <a class="btn"
+            </div>
 
-href="https://wa.me/22657420577?text=Bonjour%20DigitTech%20!%20Je%20souhaite%20m'inscrire%20à%20une%20formation.%20Merci%20de%20m'indiquer%20la%20procédure."
+        </nav>
 
-target="_blank">
+        <!-- MENU LATÉRAL -->
 
-S'inscrire
+        <div id="sideMenu" class="side-menu">
 
-</a>  </section>  <footer>  <h2>🎉 Merci pour votre confiance</h2>  <p>  DigitTech vous accompagne vers la maîtrise des outils d'Intelligence Artificielle.
+            <div class="menu-header">
 
-</p>  <a class="btn"
+                <h3>DigitTech</h3>
 
-href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+                <p>Votre univers de formation digitale</p>
 
-target="_blank">
+            </div>
 
-Rejoindre le Groupe d'Annonce
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Accueil
+            </a>
 
-</a>  <p class="copy">  © 2026 DigitTech • Tous droits réservés
+            <a href="formation.html">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Formation
+            </a>
 
-</p>  </footer>  <a class="floating"
+            <a href="groupe-vip.html">
+                <i class="fa-solid fa-crown"></i>
+                Groupe VIP
+            </a>
 
-href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+            <a href="preuves.html">
+                <i class="fa-solid fa-circle-check"></i>
+                Preuves
+            </a>
 
-target="_blank">
+            <a href="avis.html">
+                <i class="fa-solid fa-star"></i>
+                Avis
+            </a>
 
-<i class="fa-brands fa-whatsapp"></i>
+            <a href="bonus.html" class="active">
+                <i class="fa-solid fa-gift"></i>
+                Bonus
+            </a>
 
-</a>  <script src="script.js"></script>  </body>  </html>
+            <a href="faq.html">
+                <i class="fa-solid fa-circle-question"></i>
+                FAQ
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+            <div class="menu-footer">
+                <p>© 2026 DigitTech</p>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+
+                <i class="fa-solid fa-gift"></i>
+                Des avantages supplémentaires
+
+            </span>
+
+            <h1>Bonus offerts</h1>
+
+            <h2>Encore plus de valeur avec DigitTech</h2>
+
+            <p class="hero-description">
+
+                En rejoignant une formation DigitTech, vous bénéficiez
+                de plusieurs bonus pour accélérer votre apprentissage
+                et profiter pleinement de votre expérience.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#bonus"
+                   class="btn-primary">
+
+                    <i class="fa-solid fa-gift"></i>
+                    Découvrir les bonus
+
+                </a>
+
+                <a href="formation.html"
+                   class="btn-secondary">
+
+                    Voir les formations
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= BONUS ================= -->
+
+    <section class="section" id="bonus">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                Vos avantages
+            </span>
+
+            <h2>Découvrez vos bonus</h2>
+
+            <p>
+                Des ressources et des avantages supplémentaires
+                pour vous aider à apprendre, créer et progresser.
+            </p>
+
+        </div>
+
+        <div class="cards">
+
+            <!-- BONUS 1 : PROMPTS IA -->
+
+            <article class="card">
+
+                <div class="bonus-icon">
+                    <i class="fa-solid fa-file-code"></i>
+                </div>
+
+                <h3>500 Prompts IA</h3>
+
+                <p>
+                    Recevez plus de 500 prompts professionnels pour
+                    créer des images, vidéos, musiques, affiches,
+                    logos et contenus avec l'Intelligence Artificielle.
+                </p>
+
+            </article>
+
+
+            <!-- BONUS 2 : TELEGRAM -->
+
+            <article class="card">
+
+                <div class="bonus-icon">
+                    <i class="fa-brands fa-telegram"></i>
+                </div>
+
+                <h3>Compte Telegram offert</h3>
+
+                <p>
+                    Recevez gratuitement un compte Telegram prêt à
+                    l'emploi afin de profiter des fonctionnalités
+                    de la plateforme et faciliter vos échanges.
+                </p>
+
+            </article>
+
+
+            <!-- BONUS 3 : SUPPORT -->
+
+            <article class="card">
+
+                <div class="bonus-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <h3>Support de formation</h3>
+
+                <p>
+                    Après votre inscription, vous recevez votre
+                    support de formation pour apprendre étape
+                    par étape.
+                </p>
+
+            </article>
+
+
+            <!-- BONUS 4 : GROUPE VIP -->
+
+            <article class="card">
+
+                <div class="bonus-icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+
+                <h3>Accès au Groupe VIP</h3>
+
+                <p>
+                    Vous êtes ajouté au Groupe VIP afin de suivre
+                    la formation, poser vos questions et échanger
+                    avec les autres membres.
+                </p>
+
+            </article>
+
+
+            <!-- BONUS 5 : ASSISTANCE -->
+
+            <article class="card">
+
+                <div class="bonus-icon">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+
+                <h3>Assistance</h3>
+
+                <p>
+                    Nous vous accompagnons tout au long de votre
+                    apprentissage afin de répondre à vos questions.
+                </p>
+
+            </article>
+
+
+            <!-- BONUS 6 : ACCOMPAGNEMENT -->
+
+            <article class="card">
+
+                <div class="bonus-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <h3>Accompagnement</h3>
+
+                <p>
+                    Des conseils pratiques pour appliquer les notions
+                    apprises et progresser sereinement.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= STATISTIQUES ================= -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                Votre expérience DigitTech
+            </span>
+
+            <h2>Ce que vous obtenez</h2>
+
+            <p>
+                Des avantages complémentaires pour enrichir
+                votre parcours de formation.
+            </p>
+
+        </div>
+
+        <div class="stats">
+
+            <div class="stat-item">
+
+                <h1>500+</h1>
+
+                <p>Prompts IA</p>
+
+            </div>
+
+            <div class="stat-item">
+
+                <h1>6</h1>
+
+                <p>Bonus</p>
+
+            </div>
+
+            <div class="stat-item">
+
+                <h1>1</h1>
+
+                <p>Groupe VIP</p>
+
+            </div>
+
+            <div class="stat-item">
+
+                <h1>24/7</h1>
+
+                <p>Assistance</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= APPEL À L'ACTION ================= -->
+
+    <section class="community">
+
+        <div class="community-content">
+
+            <span class="section-tag">
+                Passez à l'action
+            </span>
+
+            <h2>Profitez de tous ces bonus</h2>
+
+            <p>
+                Inscrivez-vous dès maintenant pour accéder à votre
+                formation et recevoir tous les bonus.
+            </p>
+
+            <a class="btn-primary"
+               href="https://wa.me/22657420577?text=Bonjour%20DigitTech%20!%20Je%20souhaite%20m'inscrire%20à%20une%20formation.%20Merci%20de%20m'indiquer%20la%20procédure."
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i class="fa-brands fa-whatsapp"></i>
+                S'inscrire maintenant
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <img src="logo.png"
+                     alt="Logo DigitTech">
+
+                <h3>DigitTech</h3>
+
+                <p>
+                    DigitTech vous accompagne vers la maîtrise
+                    des outils d'Intelligence Artificielle.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="index.html">Accueil</a>
+                <a href="formation.html">Formations</a>
+                <a href="groupe-vip.html">Groupe VIP</a>
+                <a href="preuves.html">Preuves</a>
+                <a href="avis.html">Avis</a>
+                <a href="bonus.html">Bonus</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p class="copy">
+                © 2026 DigitTech • Tous droits réservés
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= WHATSAPP FLOTTANT ================= -->
+
+    <a class="floating"
+       href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Rejoindre le Groupe d'Annonce">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <!-- JAVASCRIPT COMMUN -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
