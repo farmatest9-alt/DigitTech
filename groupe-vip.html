@@ -1,66 +1,333 @@
-<!DOCTYPE html>  <html lang="fr">  <head>  <meta charset="UTF-8">  
-<meta name="viewport" content="width=device-width, initial-scale=1.0">  <title>Groupe VIP | DigitTech</title>  <link rel="stylesheet" href="style.css">  <link rel="preconnect" href="https://fonts.googleapis.com">  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">  <link rel="stylesheet"  
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">  </head>  <body>  <header>  <nav class="navbar">  <div class="left-part">  <button class="menu-btn" onclick="toggleMenu()">  
-☰  
-</button>  <img src="logo.png" class="logo-img">  <div class="logo-text">  
-DigitTech  
-</div>  </div>  </nav>  <div id="sideMenu" class="side-menu">  <a href="index.html"> Accueil</a>
 
-<a href="formation.html"> Formation</a>
+<!DOCTYPE html>
+<html lang="fr">
 
-<a href="groupe-vip.html"> Groupe VIP</a>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<a href="preuves.html"> Preuves</a>
+    <title>Groupe VIP | DigitTech</title>
 
-<a href="avis.html"> Avis</a>
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="style.css">
 
-<a href="bonus.html"> Bonus</a>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-<a href="faq.html"> FAQ</a>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
 
-<a href="contact.html"> Contact</a>
+<body>
 
-</div>  </header>  <section class="hero">  <div class="overlay">  <h1> Groupe VIP</h1>  <h2>Un espace réservé aux membres inscrits</h2>  <p>  Après votre inscription à une formation, vous rejoignez notre Groupe VIP où vous recevez tous les supports, les mises à jour, les ressources et un accompagnement personnalisé.
+    <!-- ================= HEADER ================= -->
+    <header class="header">
 
-</p>  </div>  </section>  <section>  <h2> Aperçu du Groupe VIP</h2>  <div class="gallery">  <img src="G1.jpg">  <img src="G2.jpg">  </div>  </section>  <section>  <h2> Ce que vous obtenez</h2>  <div class="cards">  <div class="card">  <i class="fa-solid fa-book"></i>
+        <nav class="navbar">
 
-<h3>Supports complets</h3>  <p>  Recevez les cours complets au format numérique.
+            <div class="left-part">
 
-</p>  </div>  <div class="card">  <i class="fa-solid fa-headset"></i>
+                <button class="menu-btn" onclick="toggleMenu()" aria-label="Ouvrir le menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
 
-<h3>Assistance</h3>  <p>  Posez vos questions et obtenez de l'aide.
+                <a href="index.html" class="brand">
+                    <img src="logo.png" class="logo-img" alt="Logo DigitTech">
 
-</p>  </div>  </section>  <section>  <h2> Pourquoi rejoindre le Groupe VIP ?</h2>  <p style="text-align:center;max-width:900px;margin:auto;line-height:2;">  Le Groupe VIP est réservé aux personnes inscrites. Vous bénéficiez d'un accompagnement personnalisé, des fichiers de formation, des vidéos, des modèles, des prompts professionnels et d'un accès aux nouveautés publiées par DigitTech.
+                    <span class="logo-text">DigitTech</span>
+                </a>
 
-</p>  <br><br>
+            </div>
 
-<div style="text-align:center;">  <a class="btn"
+        </nav>
 
-href="https://wa.me/22657420577?text=Bonjour%20DigitTech%20!%20Je%20souhaite%20m'inscrire%20à%20une%20formation.%20Merci%20de%20m'indiquer%20la%20procédure."
+        <!-- MENU LATERAL -->
+        <div id="sideMenu" class="side-menu">
 
-target="_blank">
+            <div class="menu-header">
+                <h3>DigitTech</h3>
+                <p>Votre univers de formation digitale</p>
+            </div>
 
-S'inscrire
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i> Accueil
+            </a>
 
-</a>  </div>  </section>  <footer>  <h2> Rejoignez DigitTech</h2>  <p>  Votre réussite commence aujourd'hui.
+            <a href="formation.html">
+                <i class="fa-solid fa-graduation-cap"></i> Formation
+            </a>
 
-</p>  <a class="btn"
+            <a href="groupe-vip.html" class="active">
+                <i class="fa-solid fa-crown"></i> Groupe VIP
+            </a>
 
-href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+            <a href="preuves.html">
+                <i class="fa-solid fa-circle-check"></i> Preuves
+            </a>
 
-target="_blank">
+            <a href="avis.html">
+                <i class="fa-solid fa-star"></i> Avis
+            </a>
 
-Groupe d'Annonce
+            <a href="bonus.html">
+                <i class="fa-solid fa-gift"></i> Bonus
+            </a>
 
-</a>  <p class="copy">  © 2026 DigitTech • Tous droits réservés
+            <a href="faq.html">
+                <i class="fa-solid fa-circle-question"></i> FAQ
+            </a>
 
-</p>  </footer>  <a class="floating"
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i> Contact
+            </a>
 
-href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+            <div class="menu-footer">
+                <p>© 2026 DigitTech</p>
+            </div>
 
-target="_blank">
+        </div>
 
-<i class="fa-brands fa-whatsapp"></i>
+    </header>
 
-</a>  <script src="script.js"></script>  </body>  
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                <i class="fa-solid fa-crown"></i>
+                Espace membres
+            </span>
+
+            <h1>Groupe VIP</h1>
+
+            <h2>Un espace réservé aux membres inscrits</h2>
+
+            <p class="hero-description">
+                Après votre inscription à une formation, vous rejoignez
+                notre Groupe VIP où vous recevez tous les supports,
+                les mises à jour, les ressources et un accompagnement
+                personnalisé.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a class="btn-primary"
+                   href="https://wa.me/22657420577?text=Bonjour%20DigitTech%20!%20Je%20souhaite%20m'inscrire%20à%20une%20formation.%20Merci%20de%20m'indiquer%20la%20procédure."
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+                    S'inscrire
+                </a>
+
+                <a class="btn-secondary" href="#avantages">
+                    Découvrir les avantages
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= APERÇU DU GROUPE ================= -->
+    <section class="section">
+
+        <div class="section-heading">
+
+            <span class="section-tag">Notre communauté</span>
+
+            <h2>Aperçu du Groupe VIP</h2>
+
+            <p>
+                Découvrez un aperçu de notre espace réservé aux membres.
+            </p>
+
+        </div>
+
+        <div class="gallery">
+
+            <img src="G1.jpg" alt="Aperçu du Groupe VIP DigitTech" loading="lazy">
+
+            <img src="G2.jpg" alt="Communauté privée DigitTech" loading="lazy">
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= AVANTAGES ================= -->
+    <section class="section" id="avantages">
+
+        <div class="section-heading">
+
+            <span class="section-tag">Vos privilèges</span>
+
+            <h2>Ce que vous obtenez</h2>
+
+            <p>
+                Des ressources et un accompagnement pour progresser
+                dans votre apprentissage.
+            </p>
+
+        </div>
+
+        <div class="cards">
+
+            <!-- Supports -->
+            <div class="card">
+
+                <i class="fa-solid fa-book"></i>
+
+                <h3>Supports complets</h3>
+
+                <p>
+                    Recevez les cours complets au format numérique.
+                </p>
+
+            </div>
+
+
+            <!-- Assistance -->
+            <div class="card">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <h3>Assistance</h3>
+
+                <p>
+                    Posez vos questions et obtenez de l'aide.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= POURQUOI NOUS REJOINDRE ================= -->
+    <section class="section">
+
+        <div class="section-heading">
+
+            <span class="section-tag">DigitTech VIP</span>
+
+            <h2>Pourquoi rejoindre le Groupe VIP ?</h2>
+
+        </div>
+
+        <div class="community-content">
+
+            <p>
+                Le Groupe VIP est réservé aux personnes inscrites.
+                Vous bénéficiez d'un accompagnement personnalisé,
+                des fichiers de formation, des vidéos, des modèles,
+                des prompts professionnels et d'un accès aux nouveautés
+                publiées par DigitTech.
+            </p>
+
+            <a class="btn-primary"
+               href="https://wa.me/22657420577?text=Bonjour%20DigitTech%20!%20Je%20souhaite%20m'inscrire%20à%20une%20formation.%20Merci%20de%20m'indiquer%20la%20procédure."
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i class="fa-brands fa-whatsapp"></i>
+                S'inscrire maintenant
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= COMMUNAUTÉ ================= -->
+    <section class="community">
+
+        <div class="community-content">
+
+            <span class="section-tag">Restons connectés</span>
+
+            <h2>Rejoignez DigitTech</h2>
+
+            <p>
+                Votre réussite commence aujourd'hui.
+            </p>
+
+            <a class="btn-primary"
+               href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i class="fa-brands fa-whatsapp"></i>
+                Groupe d'Annonce
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <img src="logo.png" alt="Logo DigitTech">
+
+                <h3>DigitTech</h3>
+
+                <p>
+                    Apprendre, créer et entreprendre grâce au digital.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="index.html">Accueil</a>
+                <a href="formation.html">Formations</a>
+                <a href="preuves.html">Preuves</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p class="copy">
+                © 2026 DigitTech • Tous droits réservés
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= WHATSAPP FLOTTANT ================= -->
+    <a class="floating"
+       href="https://chat.whatsapp.com/JlaxVI8kq6m8McZjeliCpW?s=cl&p=a&mlu=4&ilr=4&iam=0"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Rejoindre le groupe WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script src="script.js"></script>
+
+</body>
 </html>
